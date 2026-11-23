@@ -202,6 +202,13 @@
       note.className = "note ok";
       note.textContent = "You're in. Check your inbox to confirm.";
     } catch (err) {
+      // The request never reached Kit (blocker, privacy setting, flaky network):
+      // fall back to a normal form post, which lands on Kit's own success page
+      if (err instanceof TypeError) {
+        note.textContent = "Adding you…";
+        form.submit();
+        return;
+      }
       note.className = "note err";
       note.textContent = err.message || "Something went wrong. Please try again.";
     } finally {
