@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayutthaya Rebuilt: 4K Footage to License | Liam Richards</title>
+<meta name="description" content="Ayutthaya before 1767, rebuilt in full 3D by Liam Richards. 69 finished 4K clips (drone, walking and boat views) available to license for tourism, airlines, museums, education and media.">
+<meta property="og:title" content="Ayutthaya Rebuilt: 4K footage to license">
+<meta property="og:description" content="The Siamese capital before 1767, rebuilt in full 3D. 69 finished 4K clips available to license.">
+<meta property="og:image" content="https://liamrichards.co/licensing/ayutthaya/poster.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Inter:wght@400;500&family=Noto+Sans+Thai:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#0b0806; --gold:#e2b866; --gold-soft:#c9a25a; --text:#f3ead9; --muted:#b7a88f; --line:rgba(226,184,102,.22); }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--text); font-family:"Inter","Noto Sans Thai",system-ui,sans-serif; line-height:1.6; overflow-x:hidden; }
+  a { color:var(--gold); }
+  .hero { position:relative; min-height:100vh; min-height:100svh; display:flex; align-items:flex-end; overflow:hidden; }
+  .hero video, .hero .poster { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .hero::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(11,8,6,.2) 0%, rgba(11,8,6,.1) 30%, rgba(11,8,6,.7) 55%, rgba(11,8,6,.92) 80%, var(--bg) 100%); pointer-events:none; }
+  .hero .content { position:relative; z-index:2; width:min(760px,100%); padding:0 16px 56px clamp(16px,6vw,96px); animation:rise 1.4s ease-out both; }
+  @keyframes rise { from { opacity:0; transform:translateY(14px); } to { opacity:1; transform:none; } }
+  .kicker { font-family:"Cinzel",serif; font-size:13px; letter-spacing:.4em; text-transform:uppercase; color:var(--muted); }
+  h1 { margin-top:10px; font-family:"Cinzel",serif; font-weight:700; font-size:clamp(40px,7vw,92px); line-height:1; letter-spacing:.05em; color:var(--gold); text-shadow:0 2px 24px rgba(0,0,0,.6); }
+  .tagline { margin-top:18px; font-family:"Cormorant Garamond",serif; font-style:italic; font-size:clamp(21px,2.4vw,30px); line-height:1.3; }
+  .thai { margin-top:8px; font-size:16px; color:var(--muted); }
+  .cta { margin-top:28px; display:flex; gap:10px; flex-wrap:wrap; }
+  .btn { display:inline-block; padding:14px 20px; border-radius:6px; font-weight:500; font-size:15px; text-decoration:none; transition:background .2s; }
+  .btn.gold { background:var(--gold); color:#1a1208; }
+  .btn.gold:hover { background:#f0c97a; }
+  .btn.ghost { border:1px solid var(--line); color:var(--text); background:rgba(255,255,255,.05); }
+  .btn.ghost:hover { border-color:var(--gold); }
+  .sound { position:absolute; z-index:3; right:16px; top:16px; font:inherit; font-size:13px; color:var(--text); background:rgba(11,8,6,.55); border:1px solid var(--line); border-radius:99px; padding:8px 14px; cursor:pointer; }
+  section { max-width:1080px; margin:0 auto; padding:72px 16px 0; }
+  h2 { font-family:"Cinzel",serif; font-weight:500; font-size:clamp(24px,3vw,34px); letter-spacing:.06em; color:var(--gold); }
+  .lead { margin-top:14px; font-family:"Cormorant Garamond",serif; font-size:clamp(19px,2vw,23px); line-height:1.45; max-width:760px; }
+  .stills { margin-top:28px; display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+  .stills figure { position:relative; overflow:hidden; border-radius:6px; aspect-ratio:16/9; background:#16110c; }
+  .stills img { width:100%; height:100%; object-fit:cover; display:block; transition:transform .6s; }
+  .stills figure:hover img { transform:scale(1.04); }
+  .stills figcaption { position:absolute; left:0; right:0; bottom:0; padding:22px 10px 8px; font-size:12px; background:linear-gradient(0deg, rgba(11,8,6,.85), rgba(11,8,6,0)); }
+  .facts { margin-top:28px; display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+  .fact { border:1px solid var(--line); border-radius:6px; padding:18px; }
+  .fact b { display:block; font-family:"Cinzel",serif; font-size:30px; color:var(--gold); font-weight:500; }
+  .fact span { font-size:14px; color:var(--muted); }
+  .uses { margin-top:24px; display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px; }
+  .use { border-top:1px solid var(--line); padding:16px 0; }
+  .use h3 { font-size:16px; font-weight:500; }
+  .use p { font-size:14px; color:var(--muted); margin-top:4px; }
+  .steps { margin-top:20px; counter-reset:s; list-style:none; max-width:760px; }
+  .steps li { counter-increment:s; position:relative; padding:12px 0 12px 46px; border-bottom:1px solid var(--line); }
+  .steps li::before { content:counter(s); position:absolute; left:0; top:10px; width:30px; height:30px; border:1px solid var(--gold-soft); border-radius:50%; text-align:center; line-height:28px; font-family:"Cinzel",serif; color:var(--gold); }
+  .yt { margin-top:24px; position:relative; aspect-ratio:16/9; border-radius:6px; overflow:hidden; border:1px solid var(--line); background:#16110c; }
+  .yt iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+  .yt button { position:absolute; inset:0; width:100%; height:100%; border:0; cursor:pointer; color:var(--text); font:inherit; font-size:17px; background:rgba(11,8,6,.35) center/cover no-repeat; }
+  .yt button span { background:rgba(11,8,6,.78); border:1px solid var(--line); border-radius:99px; padding:12px 20px; }
+  .final { text-align:center; padding-bottom:80px; }
+  .final .cta { justify-content:center; }
+  footer { border-top:1px solid var(--line); padding:24px 16px; text-align:center; font-size:13px; color:var(--muted); }
+  @media (max-width:700px) {
+    .stills { grid-template-columns:1fr 1fr; }
+    .facts { grid-template-columns:1fr; }
+    .hero .content { padding-bottom:40px; }
+    .btn { flex:1; text-align:center; }
+  }
+  @media (prefers-reduced-motion: reduce) { .hero .content { animation:none; } }
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <img class="poster" src="poster.jpg" alt="">
+    <video id="reel" src="reel.mp4" poster="poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Highlight reel: flights over the 3D reconstruction of Ayutthaya"></video>
+    <button class="sound" id="full" type="button">Watch full screen</button>
+    <div class="content">
+      <p class="kicker">4K footage to license</p>
+      <h1>Ayutthaya,<br>rebuilt</h1>
+      <p class="tagline">The Siamese capital as it stood before 1767, reconstructed in full 3D from historical maps, travellers' accounts and archaeology.</p>
+      <p class="thai" lang="th">กรุงศรีอยุธยาก่อนปี พ.ศ. 2310 สร้างขึ้นใหม่ทั้งเมืองในรูปแบบสามมิติ พร้อมฟุตเทจ 4K สำหรับขอใช้สิทธิ์</p>
+      <div class="cta">
+        <a class="btn gold" href="mailto:hello@liamrichards.co?subject=Ayutthaya%20footage%20licence">Request a quote</a>
+        <a class="btn ghost" href="https://youtu.be/pHUjr1mhbJg" target="_blank" rel="noopener">Watch the video</a>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <h2>The whole city, not just the ruins</h2>
+    <p class="lead">Temples in their gilded and painted state, the Grand Palace, the walls, gates and forts, the canals and markets,
+      the raft houses and river traffic, the Portuguese, Japanese and Dutch quarters, and the countryside around the island,
+      planted with tens of thousands of trees.</p>
+    <div class="facts">
+      <div class="fact"><b>69</b><span>finished clips, ready to deliver</span></div>
+      <div class="fact"><b>4K</b><span>3840 × 2160, 30 fps masters</span></div>
+      <div class="fact"><b>3 ways</b><span>drone flights, walking views, boat views</span></div>
+    </div>
+    <div class="stills">
+      <figure><img src="s1.jpg" alt="" loading="lazy"><figcaption>Wat Phra Si Sanphet</figcaption></figure>
+      <figure><img src="s2.jpg" alt="" loading="lazy"><figcaption>Wat Mahathat's gilt prang</figcaption></figure>
+      <figure><img src="s3.jpg" alt="" loading="lazy"><figcaption>Raft houses below Pom Phet</figcaption></figure>
+      <figure><img src="s4.jpg" alt="" loading="lazy"><figcaption>Phra Si Sanphet in its great hall</figcaption></figure>
+      <figure><img src="s5.jpg" alt="" loading="lazy"><figcaption>Wat Chaiwatthanaram from the river</figcaption></figure>
+      <figure><img src="s6.jpg" alt="" loading="lazy"><figcaption>The island city from above</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>What it can be used for</h2>
+    <div class="uses">
+      <div class="use"><h3>Destination marketing</h3><p>Websites, social media and campaigns that show Ayutthaya at its height.</p></div>
+      <div class="use"><h3>In-flight and lounge screens</h3><p>A short edit for airlines, airports and lounges.</p></div>
+      <div class="use"><h3>Museums and exhibitions</h3><p>Looped screenings in visitor centres and galleries.</p></div>
+      <div class="use"><h3>Classrooms and lectures</h3><p>Schools, universities and education publishers.</p></div>
+      <div class="use"><h3>Hotels and cruises</h3><p>Lobby screens, guest briefings and websites.</p></div>
+      <div class="use"><h3>Film and television</h3><p>Documentaries, news features and streaming.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>How licensing works</h2>
+    <ol class="steps">
+      <li>Tell me where the footage will be shown, for how long, and roughly which shots you like.</li>
+      <li>I send a clip list and a quote for exactly that use.</li>
+      <li>You receive the 4K masters by download. The reconstruction stays my work; you get a licence to use the clips.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>The story behind the rebuild</h2>
+    <div class="yt" id="yt"><button type="button" id="ytplay" style="background-image:url('poster.jpg')"><span>▶ Play the full video</span></button></div>
+  </section>
+
+  <section class="final">
+    <h2>Interested?</h2>
+    <p class="lead" style="margin:14px auto 0">Write to me at <a href="mailto:hello@liamrichards.co?subject=Ayutthaya%20footage%20licence">hello@liamrichards.co</a>. I reply personally.</p>
+    <div class="cta"><a class="btn gold" href="mailto:hello@liamrichards.co?subject=Ayutthaya%20footage%20licence">Request a quote</a></div>
+  </section>
+</main>
+<footer>3D reconstruction and footage © Liam Richards · <a href="/">liamrichards.co</a></footer>
+<script>
+  const v = document.getElementById("reel");
+  document.getElementById("full").onclick = () => {
+    v.muted = false;
+    (v.requestFullscreen || v.webkitEnterFullscreen || v.webkitRequestFullscreen).call(v);
+    v.play();
+  };
+  document.addEventListener("fullscreenchange", () => { if (!document.fullscreenElement) v.muted = true; });
+  document.getElementById("ytplay").onclick = () => {
+    document.getElementById("yt").innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/pHUjr1mhbJg?autoplay=1" title="Ayutthaya rebuilt, on YouTube" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+  };
+</script>
+</body>
+</html>
