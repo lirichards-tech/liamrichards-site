@@ -70,6 +70,10 @@
   .claim { position:relative; z-index:3; margin:max(64px,11vh) auto 36px; width:min(880px, calc(100% - 32px));
     display:flex; flex-direction:column; align-items:center; text-align:center; pointer-events:none; }
   .claim > * { pointer-events:auto; }
+  .claim.read .nai, .claim.read .nai-sub, .claim.read .nai-th { animation:fadeaway 1.4s ease forwards; }
+  @keyframes fadeaway { from { opacity:1; } to { opacity:0; visibility:hidden; } }
+  .claim::before { transition:opacity 1.2s ease; }
+  .claim.read::before { opacity:0; }
   .claim::before { content:""; position:absolute; inset:-20px -40px; z-index:-1; pointer-events:none;
     background:radial-gradient(ellipse at center, rgba(11,8,6,.5) 0%, rgba(11,8,6,.25) 45%, rgba(11,8,6,0) 72%); }
   @media (min-width:701px) and (max-height:860px) {
@@ -105,7 +109,7 @@
     <div class="claim">
       <div class="loading" id="loading" role="status"><span class="spin"></span><span id="loadtext">Loading video…</span></div>
       <p class="nai">THIS IS NOT AI</p>
-      <p class="nai-sub">A true 3D reconstruction, modelled to historical scale and accuracy, with every building traced to a historical source. World-class work, built by hand.</p>
+      <p class="nai-sub">A true 3D reconstruction, modelled to historical scale and accuracy, with every building traced to a historical source. World-class work with the latest software.</p>
       <p class="nai-th" lang="th">นี่ไม่ใช่ภาพจาก AI แต่เป็นแบบจำลองสามมิติที่สร้างขึ้นตามมาตราส่วนและหลักฐานทางประวัติศาสตร์</p>
     </div>
     <button class="sound" id="full" type="button">Watch full screen</button>
@@ -178,7 +182,12 @@
   const v = document.getElementById("reel");
   const loading = document.getElementById("loading");
   // "Loading video…" stays in the middle until the reel is actually playing.
-  const hideLoading = () => loading.classList.add("gone");
+  const claim = document.querySelector(".claim");
+  let claimTimer = null;
+  // The "THIS IS NOT AI" statement stays 8 seconds once the reel is playing (long enough to read), then fades away.
+  const startClaimTimer = () => { if (!claimTimer) claimTimer = setTimeout(() => claim.classList.add("read"), 8000); };
+  setTimeout(startClaimTimer, 4000);  // if the reel never starts, still fade after 12 s in total
+  const hideLoading = () => { loading.classList.add("gone"); startClaimTimer(); };
   v.addEventListener("playing", hideLoading);
   v.addEventListener("timeupdate", () => { if (v.currentTime > 0) hideLoading(); });
   if (!v.paused && v.readyState >= 3) hideLoading();
