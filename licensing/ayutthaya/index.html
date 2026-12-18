@@ -105,7 +105,7 @@
 <main>
   <header class="hero">
     <img class="poster" src="poster.jpg" alt="">
-    <video id="reel" src="reel.mp4" poster="poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Highlight reel: flights over the 3D reconstruction of Ayutthaya"></video>
+    <video id="reel" poster="poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Highlight reel: flights over the 3D reconstruction of Ayutthaya"></video>
     <div class="claim">
       <div class="loading" id="loading" role="status"><span class="spin"></span><span id="loadtext">Loading video…</span></div>
       <p class="nai">THIS IS NOT AI</p>
@@ -180,6 +180,25 @@
 <footer>3D reconstruction and footage © Liam Richards · <a href="/">liamrichards.co</a></footer>
 <script>
   const v = document.getElementById("reel");
+  // Streamed in 2-second pieces (480p/720p/1080p) so it starts at once and sharpens within seconds; reel.mp4 is the fallback.
+  const HLS = "hls/master.m3u8";
+  const startPlay = () => { const p = v.play(); if (p) p.catch(() => {}); };
+  if (v.canPlayType("application/vnd.apple.mpegurl")) {
+    v.src = HLS; startPlay();
+  } else {
+    const sc = document.createElement("script");
+    sc.src = "https://cdn.jsdelivr.net/npm/hls.js@1.5.13/dist/hls.min.js";
+    sc.onload = () => {
+      if (window.Hls && Hls.isSupported()) {
+        const hls = new Hls({ startLevel: 0, capLevelToPlayerSize: true, maxBufferLength: 20 });
+        hls.loadSource(HLS); hls.attachMedia(v);
+        hls.on(Hls.Events.MANIFEST_PARSED, startPlay);
+        hls.on(Hls.Events.ERROR, (e, d) => { if (d.fatal) { hls.destroy(); v.src = "reel.mp4"; startPlay(); } });
+      } else { v.src = "reel.mp4"; startPlay(); }
+    };
+    sc.onerror = () => { v.src = "reel.mp4"; startPlay(); };
+    document.head.appendChild(sc);
+  }
   const loading = document.getElementById("loading");
   // "Loading video…" stays in the middle until the reel is actually playing.
   const claim = document.querySelector(".claim");
