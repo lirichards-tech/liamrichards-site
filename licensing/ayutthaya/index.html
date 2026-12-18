@@ -66,6 +66,15 @@
     .hero .content { padding-bottom:40px; }
     .btn { flex:1; text-align:center; }
   }
+  .loading { position:absolute; z-index:3; left:50%; top:30%; transform:translate(-50%,-50%); display:flex; align-items:center; gap:12px;
+    padding:14px 22px; border-radius:99px; background:rgba(11,8,6,.72); border:1px solid var(--line); color:var(--text);
+    font-family:"Cinzel",serif; font-size:15px; letter-spacing:.18em; text-transform:uppercase; white-space:nowrap; transition:opacity .5s; cursor:default; }
+  .loading.gone { opacity:0; pointer-events:none; }
+  .loading .spin { width:18px; height:18px; border:2px solid rgba(226,184,102,.3); border-top-color:var(--gold); border-radius:50%; animation:spin .9s linear infinite; }
+  .loading.tap { cursor:pointer; }
+  .loading.tap .spin { display:none; }
+  @keyframes spin { to { transform:rotate(360deg); } }
+  @media (max-width:700px) { .loading { top:22%; font-size:13px; } }
   @media (prefers-reduced-motion: reduce) { .hero .content { animation:none; } }
 </style>
 </head>
@@ -73,7 +82,8 @@
 <main>
   <header class="hero">
     <img class="poster" src="poster.jpg" alt="">
-    <video id="reel" src="reel.mp4" poster="poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Highlight reel: flights over the 3D reconstruction of Ayutthaya"></video>
+    <video id="reel" src="reel.mp4" poster="poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Highlight reel: flights over the 3D reconstruction of Ayutthaya"></video>
+    <div class="loading" id="loading" role="status"><span class="spin"></span><span id="loadtext">Loading video…</span></div>
     <button class="sound" id="full" type="button">Watch full screen</button>
     <div class="content">
       <p class="kicker">4K footage to license</p>
@@ -142,6 +152,20 @@
 <footer>3D reconstruction and footage © Liam Richards · <a href="/">liamrichards.co</a></footer>
 <script>
   const v = document.getElementById("reel");
+  const loading = document.getElementById("loading");
+  // "Loading video…" stays in the middle until the reel is actually playing.
+  const hideLoading = () => loading.classList.add("gone");
+  v.addEventListener("playing", hideLoading);
+  v.addEventListener("timeupdate", () => { if (v.currentTime > 0) hideLoading(); });
+  if (!v.paused && v.readyState >= 3) hideLoading();
+  // If the browser blocks autoplay (e.g. phone power saving), offer a tap to play instead of loading forever.
+  setTimeout(() => {
+    if (!loading.classList.contains("gone") && v.paused && v.readyState >= 2) {
+      loading.classList.add("tap");
+      document.getElementById("loadtext").textContent = "▶ Play video";
+    }
+  }, 4000);
+  loading.addEventListener("click", () => { if (loading.classList.contains("tap")) v.play(); });
   document.getElementById("full").onclick = () => {
     v.muted = false;
     (v.requestFullscreen || v.webkitEnterFullscreen || v.webkitRequestFullscreen).call(v);
