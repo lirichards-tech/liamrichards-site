@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en" data-l="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hegra Rebuilt: 4K Footage for The Chedi Hegra | Liam Richards</title>
+<meta name="description" content="The Nabataean city of Hegra and its tombs, rebuilt in full 3D by Liam Richards as they stood around AD 200. 14 finished 4K shots available to license.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Hegra, the city rebuilt">
+<meta property="og:description" content="The Nabataean city and its tombs, rebuilt in full 3D as they stood around AD 200.">
+<meta property="og:image" content="https://liamrichards.co/licensing/hegra/poster.jpg?w">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+    :root { color-scheme:dark; --bg:#0b0806; --gold:#e2b866; --gold-soft:#c9a25a; --text:#f3ead9; --muted:#b7a88f; --line:rgba(226,184,102,.22); }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  [hidden] { display:none !important; }
+  body { background:var(--bg); color:var(--text); font-family:"Inter","Noto Naskh Arabic",system-ui,sans-serif; line-height:1.6; overflow-x:hidden; }
+  a { color:var(--gold); }
+  .hero { position:relative; min-height:100vh; min-height:100svh; display:flex; flex-direction:column; justify-content:space-between; overflow:hidden; }
+  .hero video, .hero .poster { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .hero::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(11,8,6,0) 0%, rgba(11,8,6,0) 52%, rgba(11,8,6,.62) 82%, var(--bg) 100%), linear-gradient(90deg, rgba(11,8,6,.34) 0%, rgba(11,8,6,0) 46%); pointer-events:none; }
+  .hero .content { position:relative; z-index:2; width:min(760px,100%); padding:0 16px 56px clamp(16px,6vw,96px); animation:rise 1.4s ease-out both; }
+  @keyframes rise { from { opacity:0; transform:translateY(14px); } to { opacity:1; transform:none; } }
+  .kicker { font-family:"Cinzel",serif; font-size:13px; letter-spacing:.4em; text-transform:uppercase; color:var(--muted); }
+  h1 { margin-top:10px; font-family:"Cinzel",serif; font-weight:700; font-size:clamp(40px,7vw,92px); line-height:1; letter-spacing:.05em; color:var(--gold); text-shadow:0 2px 24px rgba(0,0,0,.6); }
+  .tagline { margin-top:18px; font-family:"Cormorant Garamond",serif; font-style:italic; font-size:clamp(21px,2.4vw,30px); line-height:1.3; }
+  .thai { margin-top:8px; font-size:16px; color:var(--muted); }
+  .cta { margin-top:28px; display:flex; gap:10px; flex-wrap:wrap; }
+  .btn { display:inline-block; border:0; cursor:pointer; font-family:inherit; padding:14px 20px; border-radius:6px; font-weight:500; font-size:15px; text-decoration:none; transition:background .2s; }
+  .btn.gold { background:var(--gold); color:#1a1208; }
+  .btn.gold:hover { background:#f0c97a; }
+  .btn.ghost { border:1px solid var(--line); color:var(--text); background:rgba(255,255,255,.05); }
+  .btn.ghost:hover { border-color:var(--gold); }
+  .sound { position:absolute; z-index:3; right:16px; top:16px; font:inherit; font-size:13px; color:var(--text); background:rgba(11,8,6,.55); border:1px solid var(--line); border-radius:99px; padding:8px 14px; cursor:pointer; }
+  section { max-width:1080px; margin:0 auto; padding:72px 16px 0; }
+  h2 { font-family:"Cinzel",serif; font-weight:500; font-size:clamp(24px,3vw,34px); letter-spacing:.06em; color:var(--gold); }
+  .lead { margin-top:14px; font-family:"Cormorant Garamond",serif; font-size:clamp(19px,2vw,23px); line-height:1.45; max-width:760px; }
+  .stills { margin-top:28px; display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+  .stills figure { position:relative; overflow:hidden; border-radius:6px; aspect-ratio:16/9; background:#16110c; }
+  .stills img { width:100%; height:100%; object-fit:cover; display:block; transition:transform .6s; }
+  .stills figure:hover img { transform:scale(1.04); }
+  .stills figcaption { position:absolute; left:0; right:0; bottom:0; padding:22px 10px 8px; font-size:12px; background:linear-gradient(0deg, rgba(11,8,6,.85), rgba(11,8,6,0)); }
+  .facts { margin-top:28px; display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+  .fact { border:1px solid var(--line); border-radius:6px; padding:18px; }
+  .fact b { display:block; font-family:"Cinzel",serif; font-size:30px; color:var(--gold); font-weight:500; }
+  .fact span { font-size:14px; color:var(--muted); }
+  .uses { margin-top:24px; display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px; }
+  .use { border-top:1px solid var(--line); padding:16px 0; }
+  .use h3 { font-size:16px; font-weight:500; }
+  .use p { font-size:14px; color:var(--muted); margin-top:4px; }
+  .steps { margin-top:20px; counter-reset:s; list-style:none; max-width:760px; }
+  .steps li { counter-increment:s; position:relative; padding:12px 0 12px 46px; border-bottom:1px solid var(--line); }
+  .steps li::before { content:counter(s); position:absolute; left:0; top:10px; width:30px; height:30px; border:1px solid var(--gold-soft); border-radius:50%; text-align:center; line-height:28px; font-family:"Cinzel",serif; color:var(--gold); }
+  .yt { margin-top:24px; position:relative; aspect-ratio:16/9; border-radius:6px; overflow:hidden; border:1px solid var(--line); background:#16110c; }
+  .yt iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+  .yt button { position:absolute; inset:0; width:100%; height:100%; border:0; cursor:pointer; color:var(--text); font:inherit; font-size:17px; background:rgba(11,8,6,.35) center/cover no-repeat; }
+  .yt button span { background:rgba(11,8,6,.78); border:1px solid var(--line); border-radius:99px; padding:12px 20px; }
+  .final { text-align:center; padding-bottom:80px; }
+  .final .cta { justify-content:center; }
+  footer { border-top:1px solid var(--line); padding:24px 16px; text-align:center; font-size:13px; color:var(--muted); }
+  @media (max-width:700px) {
+    .stills { grid-template-columns:1fr 1fr; }
+    .facts { grid-template-columns:1fr; }
+    .hero .content { padding-bottom:40px; }
+    .btn { flex:1; text-align:center; }
+  }
+  .hero .content { margin-top:auto; }
+  .claim { position:relative; z-index:3; margin:max(64px,11vh) auto 36px; width:min(880px, calc(100% - 32px));
+    display:flex; flex-direction:column; align-items:center; text-align:center; pointer-events:none; }
+  .claim > * { pointer-events:auto; }
+  .claim.read .nai, .claim.read .nai-sub, .claim.read .nai-th { animation:fadeaway 1.4s ease forwards; }
+  @keyframes fadeaway { from { opacity:1; } to { opacity:0; visibility:hidden; } }
+  .claim.read { visibility:hidden; }
+  @media (min-width:701px) and (max-height:860px) {
+    h1 { font-size:clamp(40px,5vw,60px); }
+    .tagline { margin-top:12px; font-size:20px; }
+    .cta { margin-top:18px; }
+    .claim { margin-top:52px; margin-bottom:16px; }
+    .nai { font-size:clamp(26px,3.2vw,42px); }
+    .hero .content { padding-bottom:28px; }
+  }
+  .nai { font-family:"Cinzel",serif; font-weight:700; font-size:clamp(26px,4.2vw,54px); letter-spacing:.14em; text-transform:uppercase; font-variant:normal; color:#fff;
+    text-shadow:0 2px 18px rgba(0,0,0,.75), 0 0 2px rgba(0,0,0,.6); animation:rise 1.2s .2s ease-out both; }
+  .nai-sub { margin-top:8px; font-family:"Cormorant Garamond",serif; font-style:italic; font-size:clamp(17px,1.9vw,24px); line-height:1.35;
+    color:var(--text); text-shadow:0 2px 14px rgba(0,0,0,.85); max-width:720px; animation:rise 1.2s .45s ease-out both; }
+  .nai-th { margin-top:6px; font-size:clamp(12px,1.1vw,14px); color:var(--text); opacity:.85; text-shadow:0 1px 10px rgba(0,0,0,.9); animation:rise 1.2s .6s ease-out both; }
+  .loading { margin-bottom:18px; display:flex; align-items:center; gap:12px;
+    padding:14px 22px; border-radius:99px; background:rgba(11,8,6,.72); border:1px solid var(--line); color:var(--text);
+    font-family:"Cinzel",serif; font-size:15px; letter-spacing:.18em; text-transform:uppercase; white-space:nowrap; transition:opacity .25s; cursor:default; }
+  .loading.gone { opacity:0; pointer-events:none; }
+  .loading .spin { width:18px; height:18px; border:2px solid rgba(226,184,102,.3); border-top-color:var(--gold); border-radius:50%; animation:spin .9s linear infinite; }
+  .loading.tap { cursor:pointer; }
+  .loading.tap .spin { display:none; }
+  @keyframes spin { to { transform:rotate(360deg); } }
+  @media (max-width:700px) { .claim { margin-top:64px; } .loading { font-size:13px; margin-bottom:12px; } }
+  @media (prefers-reduced-motion: reduce) { .hero .content { animation:none; } }
+
+  /* Two languages on one page: the button swaps them. Arabic reads right to left in its own faces. */
+  html[data-l=en] [lang=ar], html[data-l=ar] [lang=en] { display:none !important; }
+  [lang=ar] { direction:rtl; font-family:"Noto Naskh Arabic",serif; letter-spacing:0; font-style:normal; }
+  h1 [lang=ar], h2 [lang=ar], .nai [lang=ar], .btn [lang=ar] { font-family:"Amiri","Noto Naskh Arabic",serif; letter-spacing:0; }
+  h1 [lang=ar] { line-height:1.25; } .kicker [lang=ar] { letter-spacing:0; font-size:16px; }
+  h1 span, h2 span, p > span, h3 > span, li > span, figcaption span, .fact span span { display:inline; }
+  html[data-l=ar] .hero .content, html[data-l=ar] section { direction:rtl; text-align:right; }
+  html[data-l=ar] .hero .content { margin-left:auto; padding:0 clamp(16px,6vw,96px) 56px 16px; }
+  html[data-l=ar] .final, html[data-l=ar] footer { text-align:center; }
+  html[data-l=ar] .steps li { padding:12px 46px 12px 0; } html[data-l=ar] .steps li::before { left:auto; right:0; }
+  html[data-l=ar] .tagline, html[data-l=ar] .lead { font-size:clamp(19px,2vw,24px); line-height:1.7; }
+  .top { position:absolute; z-index:4; right:16px; top:16px; display:flex; gap:8px; } .top .sound { position:static; }
+  .use { border-top:1px solid var(--line); } button:focus-visible, a:focus-visible { outline:2px solid var(--gold); outline-offset:3px; }
+  .fact b span { font-size:inherit; color:inherit; } .fact b [lang=ar] { font-family:"Amiri",serif; }
+  @media (min-width:760px) { .uses { grid-template-columns:repeat(3,1fr); } }
+  .note { margin-top:18px; font-size:14px; color:var(--muted); max-width:760px; }
+
+  html[data-l=ar] .hero::after { background:linear-gradient(180deg, rgba(11,8,6,0) 0%, rgba(11,8,6,0) 52%, rgba(11,8,6,.62) 82%, var(--bg) 100%), linear-gradient(270deg, rgba(11,8,6,.34) 0%, rgba(11,8,6,0) 46%); }
+  .stills.four { grid-template-columns:repeat(2,1fr); } .stills.four figcaption { font-size:14px; }
+  .small { margin-top:14px; font-size:14px; color:var(--text); opacity:.86; max-width:560px; text-shadow:0 1px 10px rgba(0,0,0,.9); }
+  .hero .kicker { color:var(--text); } .tagline, .kicker { text-shadow:0 1px 14px rgba(0,0,0,.85); } .btn.ghost { background:rgba(11,8,6,.5); }
+  .use h3 { font-size:18px; } .use p { font-size:15px; }
+  /* On a phone the film sits whole at the top with the words under it, so the name across it is never cut. */
+  @media (max-width:700px) {
+    .hero { min-height:0; display:block; } .hero video, .hero .poster { inset:0 0 auto 0; height:56.25vw; } .hero::after { display:none; }
+    .hero .content { margin-top:56.25vw; padding:28px 16px 0; } html[data-l=ar] .hero .content { padding:28px 16px 0; }
+    .claim { position:absolute; inset:0 0 auto 0; width:100%; height:56.25vw; margin:0; justify-content:flex-end; } section { padding-top:56px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <img class="poster" src="poster.jpg?w" alt="">
+    <video id="reel" poster="poster.jpg?w" autoplay muted loop playsinline preload="auto" aria-label="Film: ancient Hegra rebuilt in 3D"></video>
+    <div class="top"><button class="sound" id="pause" type="button"><span lang="en">Pause</span></button></div>
+    <div class="claim"><div class="loading" id="loading" role="status"><span class="spin"></span><span id="loadtext"><span lang="en">Loading video…</span></span></div></div>
+    <div class="content">
+      <p class="kicker"><span lang="en">Prepared for The Chedi Hegra</span></p>
+      <h1><span lang="en">Hegra,<br>the city rebuilt</span></h1>
+      <p class="tagline"><span lang="en">The city your guests cannot see, as it stood around AD 200. Silent 4K films for your lounge and rooms.</span></p>
+      <div class="cta"><button class="btn gold" id="full" type="button"><span lang="en">Watch the film (80 seconds, silent)</span></button><a class="btn ghost" lang="en" href="mailto:hello@liamrichards.co?subject=Hegra%20footage%20for%20The%20Chedi%20Hegra">Write to Liam</a></div>
+      <p class="small"><span lang="en">A 3D model, built to scale from excavation plans, measured drawings and photographs, and filmed like a real place.</span></p>
+    </div>
+  </header>
+
+  <section id="shots">
+    <h2><span lang="en">The part your guests cannot see</span></h2>
+    <p class="lead"><span lang="en">Your guests walk among the tombs. The city that carved them lies under low mounds in the sand. Here it stands again: the walls and the Roman gate, the markets and courtyards, the temple on its rock, and the camel caravans coming in from the desert.</span></p>
+    <div class="stills four">
+      <figure><img src="s5.jpg" alt="Camels on the road to the Roman gate" loading="lazy"><figcaption><span lang="en">Camels on the road to the Roman gate</span></figcaption></figure>
+      <figure><img src="s4.jpg" alt="The temple above the markets" loading="lazy"><figcaption><span lang="en">The temple above the markets</span></figcaption></figure>
+      <figure><img src="s3.jpg" alt="A shared meal in the Diwan" loading="lazy"><figcaption><span lang="en">A shared meal in the Diwan</span></figcaption></figure>
+      <figure><img src="s1.jpg" alt="A caravan passes Qasr al-Farid" loading="lazy"><figcaption><span lang="en">A caravan passes Qasr al-Farid</span></figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2><span lang="en">Where it could play at The Chedi Hegra</span></h2>
+    <div class="uses">
+      <div class="use"><h3><span lang="en">Al Mahatta Lounge</span></h3><p><span lang="en">A slow, silent film your guests can glance at or sit with.</span></p></div>
+      <div class="use"><h3><span lang="en">Before the tour</span></h3><p><span lang="en">Guests see the city first, then walk out to the tombs.</span></p></div>
+      <div class="use"><h3><span lang="en">In the rooms</span></h3><p><span lang="en">A first evening in Hegra, on the room screen, with no sound needed.</span></p></div>
+    </div>
+    <p class="note"><span lang="en">It can also be licensed for your website and social media.</span></p>
+  </section>
+
+  <section>
+    <h2><span lang="en">Who made this</span></h2>
+    <p class="lead"><span lang="en">I am Liam Richards. I rebuild ancient sites in 3D, building by building, from maps, excavation reports and photographs. I have qualifications in architecture and seven years in the building industry in Australia, so I rebuild a place the way a builder would: to scale, wall by wall. I film each site from its finished model. You can see <a href="https://youtu.be/pHUjr1mhbJg" target="_blank" rel="noopener">another city I rebuilt here</a>.</span></p>
+    <div class="facts">
+      <div class="fact"><b>14</b><span><span lang="en">silent shots, ready to play</span></span></div>
+      <div class="fact"><b>4K</b><span><span lang="en">sharp on a large screen</span></span></div>
+      <div class="fact"><b><span lang="en">Any view</span></b><span><span lang="en">new shots filmed from the model on request</span></span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span lang="en">A simple first step</span></h2>
+    <ol class="steps">
+      <li><span lang="en">I would start with one silent loop for the lounge. If you prefer another place or other shots, tell me and I will prepare it.</span></li>
+      <li><span lang="en">I send a quote for exactly that use, with the shots, the place and the length of time written plainly.</span></li>
+      <li><span lang="en">You receive the 4K files by download, with your logo at the end if you wish. The reconstruction stays my work; you get a licence to use the footage.</span></li>
+    </ol>
+    <p class="note"><span lang="en">This is an interpretive reconstruction. The tombs, walls and streets follow the published surveys and excavations; where nothing survives, such as cloth, awnings and daily life, it follows what is known of the period. The meal in the Diwan is set around AD 75; ancient writers describe such gatherings, with singers and a host who serves his own guests. The people in the scenes are imagined. The scenes are filmed from a 3D model, not generated as video. AI tools helped make the people, their movements and the animals, and helped restore some worn carvings before they were modelled.</span></p>
+  </section>
+
+  <section class="final">
+    <h2><span lang="en">If this suits your guests</span></h2>
+    <p class="lead" style="margin:14px auto 0"><span lang="en">Write to me at <a href="mailto:hello@liamrichards.co?subject=Hegra%20footage%20for%20The%20Chedi%20Hegra">hello@liamrichards.co</a>. I reply personally.</span></p>
+    <div class="cta"><a class="btn gold" lang="en" href="mailto:hello@liamrichards.co?subject=Hegra%20footage%20for%20The%20Chedi%20Hegra">Write to Liam</a></div>
+  </section>
+</main>
+<footer><span lang="en">3D reconstruction and footage © Liam Richards</span> · <a href="/">liamrichards.co</a></footer>
+<script>
+  const v = document.getElementById("reel");
+  // Streamed in 2-second pieces (480p/720p/1080p) so it starts at once and sharpens within seconds; film.mp4 is the fallback.
+  const HLS = "hls-film/master.m3u8";
+  const startPlay = () => { const p = v.play(); if (p) p.catch(() => {}); };
+  if (v.canPlayType("application/vnd.apple.mpegurl")) {
+    v.src = HLS; startPlay();
+  } else {
+    const sc = document.createElement("script");
+    sc.src = "https://cdn.jsdelivr.net/npm/hls.js@1.5.13/dist/hls.min.js";
+    sc.onload = () => {
+      if (window.Hls && Hls.isSupported()) {
+        const hls = new Hls({ startLevel: 0, capLevelToPlayerSize: true, maxBufferLength: 20 });
+        hls.loadSource(HLS); hls.attachMedia(v);
+        hls.on(Hls.Events.MANIFEST_PARSED, startPlay);
+        hls.on(Hls.Events.ERROR, (e, d) => { if (d.fatal) { hls.destroy(); v.src = "film.mp4"; startPlay(); } });
+      } else { v.src = "film.mp4"; startPlay(); }
+    };
+    sc.onerror = () => { v.src = "film.mp4"; startPlay(); };
+    document.head.appendChild(sc);
+  }
+  const loading = document.getElementById("loading");
+  // "Loading video…" stays in the middle until the reel is actually playing.
+  const claim = document.querySelector(".claim");
+  // The label goes the moment the film moves. Nothing dark is left over the picture.
+  const hideLoading = () => { loading.classList.add("gone"); setTimeout(() => claim.classList.add("read"), 300); };
+  v.addEventListener("playing", hideLoading);
+  v.addEventListener("timeupdate", () => { if (v.currentTime > 0) hideLoading(); });
+  if (!v.paused && v.readyState >= 3) hideLoading();
+  // If the browser blocks autoplay (e.g. phone power saving), offer a tap to play instead of loading forever.
+  setTimeout(() => {
+    if (!loading.classList.contains("gone") && v.paused && v.readyState >= 2) {
+      loading.classList.add("tap");
+      document.querySelectorAll("#loadtext span").forEach((e) => { e.textContent = "▶ Play video"; });
+    }
+  }, 4000);
+  loading.addEventListener("click", () => { if (loading.classList.contains("tap")) v.play(); });
+  document.getElementById("full").onclick = () => { v.currentTime = 0; (v.requestFullscreen || v.webkitEnterFullscreen || v.webkitRequestFullscreen)?.call(v); v.play(); };
+  const pause = document.getElementById("pause"), words = { play: "Play", pause: "Pause" };
+  const showPause = () => { pause.children[0].textContent = words[v.paused ? "play" : "pause"]; };
+  pause.onclick = () => (v.paused ? v.play() : v.pause()); v.addEventListener("play", showPause); v.addEventListener("pause", showPause);
+</script>
+</body>
+</html>
