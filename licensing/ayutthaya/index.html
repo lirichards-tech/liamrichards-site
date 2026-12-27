@@ -7,7 +7,7 @@
 <meta name="description" content="Ayutthaya before 1767, rebuilt in full 3D by Liam Richards. 69 finished 4K clips (drone, walking and boat views) available to license for tourism, airlines, museums, education and media.">
 <meta property="og:title" content="Ayutthaya Rebuilt: 4K footage to license">
 <meta property="og:description" content="The Siamese capital before 1767, rebuilt in full 3D. 69 finished 4K clips available to license.">
-<meta property="og:image" content="https://liamrichards.co/licensing/ayutthaya/poster.jpg">
+<meta property="og:image" content="https://liamrichards.co/licensing/ayutthaya/poster.jpg?w2">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -99,13 +99,20 @@
   @keyframes spin { to { transform:rotate(360deg); } }
   @media (max-width:700px) { .claim { margin-top:64px; } .loading { font-size:13px; margin-bottom:12px; } }
   @media (prefers-reduced-motion: reduce) { .hero .content { animation:none; } }
+  /* On a phone the film sits whole at the top with the words under it, so the name across it is never cut. */
+  @media (max-width:700px) {
+    .hero { min-height:0; display:block; } .hero video, .hero .poster { inset:0 0 auto 0; height:56.25vw; } .hero::after, .claim::before { display:none; }
+    .claim, .claim.read { margin:0 auto; width:calc(100% - 32px); padding-top:calc(56.25vw + 26px); visibility:visible; }
+    .claim.read .nai, .claim.read .nai-sub, .claim.read .nai-th { animation:none; }
+    .loading { position:absolute; top:calc(56.25vw - 64px); margin:0; } .hero .content { margin-top:0; padding:30px 16px 0; } section { padding-top:56px; }
+  }
 </style>
 </head>
 <body>
 <main>
   <header class="hero">
-    <img class="poster" src="poster.jpg" alt="">
-    <video id="reel" poster="poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Highlight reel: flights over the 3D reconstruction of Ayutthaya"></video>
+    <img class="poster" src="poster.jpg?w2" alt="">
+    <video id="reel" poster="poster.jpg?w2" autoplay muted loop playsinline preload="auto" aria-label="Highlight reel: flights over the 3D reconstruction of Ayutthaya"></video>
     <div class="claim">
       <div class="loading" id="loading" role="status"><span class="spin"></span><span id="loadtext">Loading video…</span></div>
       <p class="nai">THIS IS NOT AI</p>
@@ -168,7 +175,7 @@
 
   <section>
     <h2>The story behind the rebuild</h2>
-    <div class="yt" id="yt"><button type="button" id="ytplay" style="background-image:url('poster.jpg')"><span>▶ Play the full video</span></button></div>
+    <div class="yt" id="yt"><button type="button" id="ytplay" style="background-image:url('poster.jpg?w2')"><span>▶ Play the full video</span></button></div>
   </section>
 
   <section class="final">
@@ -180,8 +187,8 @@
 <footer>3D reconstruction and footage © Liam Richards · <a href="/">liamrichards.co</a></footer>
 <script>
   const v = document.getElementById("reel");
-  // Streamed in 2-second pieces (480p/720p/1080p) so it starts at once and sharpens within seconds; reel.mp4 is the fallback.
-  const HLS = "hls/master.m3u8";
+  // Streamed in 2-second pieces (480p/720p/1080p) so it starts at once and sharpens within seconds; film.mp4 is the fallback.
+  const HLS = "hls-film/master.m3u8";
   const startPlay = () => { const p = v.play(); if (p) p.catch(() => {}); };
   if (v.canPlayType("application/vnd.apple.mpegurl")) {
     v.src = HLS; startPlay();
@@ -193,10 +200,10 @@
         const hls = new Hls({ startLevel: 0, capLevelToPlayerSize: true, maxBufferLength: 20 });
         hls.loadSource(HLS); hls.attachMedia(v);
         hls.on(Hls.Events.MANIFEST_PARSED, startPlay);
-        hls.on(Hls.Events.ERROR, (e, d) => { if (d.fatal) { hls.destroy(); v.src = "reel.mp4"; startPlay(); } });
-      } else { v.src = "reel.mp4"; startPlay(); }
+        hls.on(Hls.Events.ERROR, (e, d) => { if (d.fatal) { hls.destroy(); v.src = "film.mp4"; startPlay(); } });
+      } else { v.src = "film.mp4"; startPlay(); }
     };
-    sc.onerror = () => { v.src = "reel.mp4"; startPlay(); };
+    sc.onerror = () => { v.src = "film.mp4"; startPlay(); };
     document.head.appendChild(sc);
   }
   const loading = document.getElementById("loading");
